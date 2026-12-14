@@ -1,0 +1,1 @@
+console.log("Site da história do KorweBot carregado.");
